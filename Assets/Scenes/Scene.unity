@@ -149,18 +149,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Scripts
   boid: {fileID: 1609779869869558555, guid: a10493d5b108dbb438ba2f16c08ada8b, type: 3}
-  boidAmount: 50
+  boidAmount: 30
   alignmentWeight: 1
   cohesionWeight: 1
-  separationWeight: 1.5
-  radius: 10
-  separationRadius: 1.5
-  maxSpeed: 10
-  minSpeed: 2
-  acceleration: 10
+  radius: 5
   turnSpeed: 50
-  avoidanceWeight: 4
-  rayLength: 5
+  maxSpeed: 10
+  acceleration: 10
+  rayLenght: 5
   rayAngle: 35
   rayLayer:
     serializedVersion: 2
